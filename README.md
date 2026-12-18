@@ -1,4 +1,4 @@
-# Stíny popela — prototyp 0.2.0
+# Hei— prototyp 0.2.0
 
 Unity 6000.3.27f1 LTS, URP, Android arm64. Budoucí iOS verze používá společný projekt.
 
